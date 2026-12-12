@@ -1,0 +1,1 @@
+{"name":"PhysicsRaid.Editor","references":["PhysicsRaid.Runtime","Unity.InputSystem","Unity.TextMeshPro","UnityEngine.UI"],"includePlatforms":["Editor"]}

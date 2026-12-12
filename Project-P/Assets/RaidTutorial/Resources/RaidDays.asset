@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d4ace336e9828d7860d9594b3916468, type: 3}
+  m_Name: RaidDays
+  m_EditorClassIdentifier: Assembly-CSharp::RaidDayCampaign
+  days:
+  - {fileID: 11400000, guid: 2aaac4817e3c504448bcfef2f5d8ca94, type: 2}
+  - {fileID: 11400000, guid: eb55054a94df1444c8a43806dd06f6c0, type: 2}
+  - {fileID: 11400000, guid: d1a4e4c0de7832944af82e2b360cde80, type: 2}
+  - {fileID: 11400000, guid: c39b67daf95f96a459ce64e7317bc8fc, type: 2}
+  - {fileID: 11400000, guid: e7fa922c692aa5844bff471cef875faa, type: 2}

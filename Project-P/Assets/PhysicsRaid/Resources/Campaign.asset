@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 102f058b2a58f2149ade6c97ec06435e, type: 3}
+  m_Name: Campaign
+  m_EditorClassIdentifier: 
+  stages:
+  - rooms: 2
+    guardsPerRoom: 1
+    elite: 0
+  - rooms: 3
+    guardsPerRoom: 1
+    elite: 1
+  - rooms: 4
+    guardsPerRoom: 2
+    elite: 1
+  weapons:
+  - label: Pistol
+    delivery: 0
+    damage: 48
+    impulse: 9
+    interval: 0.3
+    radius: 0
+    tint: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  - label: Rifle
+    delivery: 1
+    damage: 29
+    impulse: 6
+    interval: 0.095
+    radius: 0
+    tint: {r: 0, g: 1, b: 1, a: 1}
+  - label: Grenade
+    delivery: 2
+    damage: 145
+    impulse: 22
+    interval: 0.9
+    radius: 5
+    tint: {r: 0, g: 1, b: 0, a: 1}
+  - label: RPG
+    delivery: 3
+    damage: 190
+    impulse: 32
+    interval: 1.2
+    radius: 6
+    tint: {r: 1, g: 0.32, b: 0.1, a: 1}
+  guardHealth: 90
+  eliteHealth: 180
+  attackInterval: 1.7
+  clearReward: 60
+  upgradePrice: 50

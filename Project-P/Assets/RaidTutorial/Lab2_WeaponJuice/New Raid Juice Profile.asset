@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b14f3aea2df32f2bb6faa28cfb7463ed, type: 3}
+  m_Name: New Raid Juice Profile
+  m_EditorClassIdentifier: Assembly-CSharp::RaidJuiceProfile
+  weapons:
+  - label: Pistol
+    kick: 20
+    recovery: 6
+    maxKick: 6
+    brakeFactor: 0.52
+    punchBack: 0.014
+    punchUp: 0.003
+    tilt: 2
+    trauma: 0.07
+    flashColor: {r: 1, g: 0.82, b: 0.45, a: 1}
+    flashIntensity: 2.5
+    flashRange: 3.5
+    flashTime: 0.045
+    flashSize: 0.07
+    sparks: 5
+    sparkSpeed: 3.5
+    killStop: 0.045
+    fovPunch: 0
+    shell: 1
+    shellSize: {x: 0.009, y: 0.016, z: 0.009}
+  - label: Rifle
+    kick: 25
+    recovery: 4
+    maxKick: 6
+    brakeFactor: 0.52
+    punchBack: 0.011
+    punchUp: 0.003
+    tilt: 1.2
+    trauma: 0.05
+    flashColor: {r: 1, g: 0.74, b: 0.36, a: 1}
+    flashIntensity: 3
+    flashRange: 3.5
+    flashTime: 0.035
+    flashSize: 0.09
+    sparks: 4
+    sparkSpeed: 3.5
+    killStop: 0.03
+    fovPunch: 0
+    shell: 1
+    shellSize: {x: 0.011, y: 0.022, z: 0.011}
+  - label: Grenade
+    kick: 50
+    recovery: 0.1
+    maxKick: 6
+    brakeFactor: 0.52
+    punchBack: 0.02
+    punchUp: 0.003
+    tilt: 4
+    trauma: 0.04
+    flashColor: {r: 1, g: 0.82, b: 0.45, a: 1}
+    flashIntensity: 0
+    flashRange: 3.5
+    flashTime: 0.045
+    flashSize: 0.07
+    sparks: 0
+    sparkSpeed: 3.5
+    killStop: 0.06
+    fovPunch: 0
+    shell: 0
+    shellSize: {x: 0.009, y: 0.016, z: 0.009}
+  - label: RPG
+    kick: 20
+    recovery: 5
+    maxKick: 6
+    brakeFactor: 0.52
+    punchBack: 0.02
+    punchUp: 0.003
+    tilt: 3
+    trauma: 0.35
+    flashColor: {r: 1, g: 0.55, b: 0.25, a: 1}
+    flashIntensity: 6
+    flashRange: 6
+    flashTime: 0.08
+    flashSize: 0.16
+    sparks: 0
+    sparkSpeed: 3.5
+    killStop: 0.08
+    fovPunch: 4
+    shell: 0
+    shellSize: {x: 0.009, y: 0.016, z: 0.009}
+  maxShakeAngle: 5
+  maxShakeRoll: 3
+  shakeFrequency: 22
+  traumaDecay: 1.6
+  hitColor: {r: 0.95, g: 0.94, b: 0.87, a: 1}
+  killColor: {r: 1, g: 0.33, b: 0.24, a: 1}
+  markerTime: 0.16
+  stopTimeScale: 0.05
+  blastTrauma: 0.9
+  blastReach: 3
+  blastFov: 7
+  blastLight: 9
+  hurtTrauma: 0.28
+  hurtTint: {r: 0.85, g: 0.08, b: 0.05, a: 0.38}
+  bloomPerKick: 0.09

@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfe33fcf4119fc6993b02226386ab150, type: 3}
+  m_Name: Day04
+  m_EditorClassIdentifier: Assembly-CSharp::RaidDay
+  title: Night shift
+  objective: 0
+  difficulty: Hard
+  briefing: 'The night crew moved the captive to the far upper bay.
+
+    Low visibility.
+    Expect elites holding the inner doors.'
+  reward: 140
+  timeLimit: 180
+  bays: 3
+  stationConsoles: 1
+  objectivePoint: {x: -2.8, y: 3.8, z: 22.65}
+  objectiveYaw: 145
+  fogColor: {r: 0.22, g: 0.27, b: 0.35, a: 1}
+  fogDensity: 0.017
+  sunColor: {r: 0.62, g: 0.7, b: 0.95, a: 1}
+  sunIntensity: 0.7
+  sunAngles: {x: 48, y: 135}
+  covers:
+  - kind: 1
+    position: {x: 0, y: 0, z: 8.4}
+    yaw: 0
+    size: {x: 2.4, y: 1, z: 0.45}
+  - kind: 0
+    position: {x: -3.3, y: 0, z: 17.2}
+    yaw: 15.000001
+    size: {x: 1.2, y: 1.1, z: 1.2}
+  - kind: 2
+    position: {x: 2.5, y: 0, z: 17.4}
+    yaw: 0
+    size: {x: 3, y: 2.8, z: 0.3}
+  - kind: 4
+    position: {x: 3.8, y: 3.8, z: 12.4}
+    yaw: 0
+    size: {x: 0.9, y: 1.1, z: 0.9}
+  - kind: 0
+    position: {x: -1, y: 3.8, z: 18.4}
+    yaw: 0
+    size: {x: 1.2, y: 1.1, z: 1.2}
+  - kind: 1
+    position: {x: 0.1, y: 0, z: -7.17}
+    yaw: 0
+    size: {x: 2.4, y: 1, z: 0.45}
+  guards:
+  - rank: 0
+    position: {x: 3, y: 0, z: 2.6}
+    yaw: 185
+    hasFlank: 0
+    flank: {x: 3, y: 0, z: 2.6}
+    delay: 2.5
+  - rank: 1
+    position: {x: -3, y: 0, z: 12.6}
+    yaw: 175
+    hasFlank: 1
+    flank: {x: -3.4, y: 0, z: 7.6000004}
+    delay: 2
+  - rank: 0
+    position: {x: 3.2, y: 0, z: 13.2}
+    yaw: 195
+    hasFlank: 0
+    flank: {x: 3.2, y: 0, z: 13.2}
+    delay: 2.5
+  - rank: 1
+    position: {x: -3, y: 0, z: 22.4}
+    yaw: 170
+    hasFlank: 0
+    flank: {x: -3, y: 0, z: 22.4}
+    delay: 2
+  - rank: 0
+    position: {x: 2.5, y: 3.8, z: -2.4}
+    yaw: 9.999999
+    hasFlank: 0
+    flank: {x: 2.5, y: 3.8, z: -2.4}
+    delay: 3
+  - rank: 1
+    position: {x: -3, y: 3.8, z: 12.4}
+    yaw: 180
+    hasFlank: 1
+    flank: {x: -3.4, y: 3.8, z: 17.4}
+    delay: 2
+  - rank: 2
+    position: {x: 2.6, y: 3.8, z: 22.4}
+    yaw: 200
+    hasFlank: 0
+    flank: {x: 2.6, y: 3.8, z: 22.4}
+    delay: 1.5
+  - rank: 0
+    position: {x: 1.65, y: 0, z: 19.42}
+    yaw: 180
+    hasFlank: 1
+    flank: {x: 3.15, y: 0, z: 19.42}
+    delay: 2
+  - rank: 1
+    position: {x: 0.39, y: 0.02, z: -6.22}
+    yaw: 180
+    hasFlank: 1
+    flank: {x: 1.89, y: 0.02, z: -6.22}
+    delay: 2
+  - rank: 0
+    position: {x: -2.34, y: 3.96, z: 3.36}
+    yaw: 180
+    hasFlank: 1
+    flank: {x: -0.8399999, y: 3.96, z: 3.36}
+    delay: 2
